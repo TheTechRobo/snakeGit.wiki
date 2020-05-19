@@ -1,2 +1,2 @@
 __Progress on finishing pyGit:__ 
-![7%](http://progress-bar.dev/7/) — The base is still under development, interactivity hasn't been started yet, and other arguments have not been started yet.
+![11%](http://progress-bar.dev/11/) — The basic commands are implemented, but other ones have yet to be programmed. Interactivity hasn't been coded yet either.
